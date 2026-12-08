@@ -113,6 +113,7 @@ if (isset($_SESSION['username'])) {
         if (!empty($row)) { 
             //jika data ada (berhasil), alihkan ke halaman admin
             $_SESSION['username'] = $username; //simpan variable username dalam session
+            header("location:admin.php");
         } else {
             //jika data tidak ada (gagal), tetap di halaman login
             header("location:login.php");
